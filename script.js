@@ -1,7 +1,6 @@
-// Footer year
 const year = document.getElementById("y");
 if (year) year.textContent = new Date().getFullYear();
-// Mobile menu: 
+// Mobile menu:
 const burger = document.querySelector(".burger");
 const menu = document.getElementById("m");
 if (burger && menu) {
